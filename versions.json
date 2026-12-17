@@ -2,9 +2,9 @@
   "schema": 1,
   "addons": {
     "ForeverSpellDamage": {
-      "version": "0.4.3",
-      "notes": "Estimate Sinister Strike from readable main-hand damage and the tooltip bonus.",
-      "download_url": "https://github.com/Sulkhan-43/shoff-addon-versions/releases/download/ForeverSpellDamage-v0.4.3/ForeverSpellDamage-0.4.3.zip"
+      "version": "0.5.0",
+      "notes": "Add automatic Backstab estimates and tooltip averages for supported combo-point finishers.",
+      "download_url": "https://github.com/Sulkhan-43/shoff-addon-versions/releases/download/ForeverSpellDamage-v0.5.0/ForeverSpellDamage-0.5.0.zip"
     },
     "ForeverMailSound": {
       "version": "0.1.0",
@@ -17,9 +17,9 @@
       "download_url": "https://github.com/Sulkhan-43/shoff-addon-versions/releases/download/ForeverCooldowns-v0.1.2/ForeverCooldowns-0.1.2.zip"
     },
     "Shoff-Addon-Viewer": {
-      "version": "0.6.1",
-      "notes": "Describe Gathering Coach auction-value estimates, price freshness and missing-price behavior in the catalog.",
-      "download_url": "https://github.com/Sulkhan-43/shoff-addon-versions/releases/download/Shoff-Addon-Viewer-v0.6.1/Shoff-Addon-Viewer-0.6.1.zip"
+      "version": "0.7.0",
+      "notes": "Add Forever Stealth HUD controls and describe Rogue spell damage estimates.",
+      "download_url": "https://github.com/Sulkhan-43/shoff-addon-versions/releases/download/Shoff-Addon-Viewer-v0.7.0/Shoff-Addon-Viewer-0.7.0.zip"
     },
     "ForeverGatheringCoach": {
       "version": "0.5.0",
@@ -40,6 +40,11 @@
       "version": "0.3.0",
       "notes": "Supplies complete class rank data for Spell Rank Advisor views.",
       "download_url": "https://github.com/Sulkhan-43/shoff-addon-versions/releases/download/ForeverTrainerPlanner-v0.3.0/ForeverTrainerPlanner-0.3.0.zip"
+    },
+    "ForeverStealthHUD": {
+      "version": "0.1.0",
+      "notes": "Movable Rogue HUD for Stealth cooldown and combat state with elapsed time.",
+      "download_url": "https://github.com/Sulkhan-43/shoff-addon-versions/releases/download/ForeverStealthHUD-v0.1.0/ForeverStealthHUD-0.1.0.zip"
     },
     "ForeverVendorProtection": {
       "version": "0.1.0",
